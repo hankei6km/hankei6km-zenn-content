@@ -6,7 +6,7 @@ topics:
   - notion
   - textlint
   - markdown
-published: false
+published: true
 ---
 
 ちょっと前から、Zenn の記事を Notion で作成しようと試行錯誤しています。
